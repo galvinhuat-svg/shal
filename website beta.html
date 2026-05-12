@@ -35,7 +35,7 @@
   </style>
 </head>
 <body>
-  <h1>Shalvyn and Willis</h1>
+  <h1>Our Memories</h1>
   <div class="gallery">
     <!-- Foto 0 sampai 38 -->
     <a href="cerita0.html"><img src="0.jpeg" alt="Foto 0"></a>
@@ -78,5 +78,16 @@
     <a href="cerita37.html"><img src="37.jpeg" alt="Foto 37"></a>
     <a href="cerita38.html"><img src="38.jpeg" alt="Foto 38"></a>
   </div>
+  <div id="qrcode"></div>
+<script src="https://cdn.jsdelivr.net/npm/qrcodejs/qrcode.min.js"></script>
+<script>
+  new QRCode(document.getElementById("qrcode"), {
+    text: "https://shal.github.io/our-memories",
+    width: 150,
+    height: 150
+  });
+</script>
+
+
 </body>
 </html>
