@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Last Messages</title>
+  <style>
+    body {
+      font-family: 'Trebuchet MS', sans-serif;
+      background: linear-gradient(to right, #654ea3, #eaafc8);
+      color: #fff;
+      text-align: center;
+      padding: 50px;
+    }
+    h1 {
+      color: #ffe0f7;
+      text-shadow: 2px 2px 6px rgba(0,0,0,0.6);
+    }
+    .story p {
+      opacity: 0;
+      transition: opacity 1s ease;
+      margin: 20px auto;
+      max-width: 600px;
+      line-height: 1.6;
+    }
+    .story p.show {
+      opacity: 1;
+    }
+  </style>
+</head>
+<body>
+  <h1>Riwayat Kita</h1>
+  <div class="story" id="story"></div>
+  <a href="website beta.html">← Kembali ke Galeri</a>
+
+ <script>
+  // Array berisi paragraf-paragraf
+  const paragraphs = [
+    "aku dah kawani kau ga lama tapi aku dah liat kau struggle berkali kali dan kau juga begitu.",
+    "Setiap langkah yang kau buat selalu kau pertimbangkan dampaknya ke orang , kau terlalu mikirin perasaan orang terkadang.",
+    "kau perlu istirahat juga setidakny itu dari yang kuliat.",
+    "tapi aku mau blg makasih utk setiap moment yang dah kau bikin bareng aku , aku bersyukur punya kawan kaya kau.",
+    "aku pernah di tmpt yang kau g suka dan kau masih terima aku.",
+    "aku berusaha balas semua kebaikanmu bukan cm sbg utang budi tapi aku merasa kau berharga aja jadi bkn soal utang budi aja.",
+    "kita bakal pisah dan jauh ratusan sampai ribuan km yg pisahin kita , aku yakin kita ga bakal contact.",
+    "tapi aku berharap kau ttp berkembang dan jadi shalvyn yg kukenal 'ceria' 'baik' 'pintar' 'dsbny'.",
+    "kau orang yang paling perfect kutemui tapi juga orang paling rapuh pernah kuliat.",
+    "aku mungkin g bakal bs ajak kw ngomong dgr gosipmu dgr ceritamu lagi , tapi aku ttp ada smmu sbg kawanmu.",
+    "kalau ada apa apa chat aja dan juga call aku kalau kau perlu dan kesepian."
+  ];
+
+  const storyContainer = document.getElementById("story");
+
+  // Masukkan paragraf ke dalam <p>
+  paragraphs.forEach(text => {
+    const p = document.createElement("p");
+    p.textContent = text;
+    storyContainer.appendChild(p);
+  });
+
+  // Tampilkan paragraf satu per satu
+  let i = 0;
+  const ps = storyContainer.querySelectorAll("p");
+  const interval = setInterval(() => {
+    ps[i].classList.add("show");
+    i++;
+    if (i === ps.length) clearInterval(interval);
+  }, 1000); // jeda 1 detik antar paragraf
+</script>
+</body>
+</html>

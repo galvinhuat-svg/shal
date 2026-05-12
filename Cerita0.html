@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Messages i left for you</title>
+
+</head>
+<body>
+		<h3><content>_... .._ .___ ._ _. __.<content><h3>
+						<h3><content>_._ ._ .._</content></h3>
+  <button onclick="document.getElementById('musik').play()">Play Musik</button>
+<audio id="musik" loop>
+  <source src="YOUNGCREATORCREW.mp3" type="audio/mpeg">
+</audio>
+<script>
+function playMusic() {
+  const audio = document.getElementById("musik");
+  audio.play().catch(error => {
+    console.log("Autoplay diblokir, user harus klik tombol:", error);
+  });
+}
+</script>
+</body>
+</html>
